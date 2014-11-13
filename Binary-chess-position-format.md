@@ -16,4 +16,4 @@ _black pawn: 12_
 
 _position: piece0 * 13^0 + piece1 * 13^1 + ... + piece63 * 13^63_
 
-**EDIT: This would probably take to much space. Maybe we'll only save the games as a list of moves. But we'll worry about that later.**
+**EDIT: This would probably take too much space. Maybe we'll only save the games as a list of moves. But we'll worry about that later.**
