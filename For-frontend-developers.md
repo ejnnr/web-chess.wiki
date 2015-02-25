@@ -7,9 +7,23 @@ There are several classes you can use:
 
 # Dialogs
 Dialogs are done like this:
+
 `<div class="dialog" style="width: _dialog's width_;">
 	<div class="closeDialog"></div>
 	_dialog content here_
-</div>`
+</div>
+`
+
 main.css will then automatically place div.closeDialog on the right side and give it a fitting background image (16x16 px).
 The dialog will be invisible by default. To make it visible, add the class 'visible'. It's important you do it that way and not show it manually, because ui.js will remove that class when the user clicks on closeDialog.
+
+# Naming guidelines
+Guidelines only valid for frontend programming:
+* IDs are not only the name of the element, but contain the whole path. Example:
+`<div id='outerBox'>
+	<div id='outerBox-innerBox'>
+		<div id='outerBox-innerBox-anotherBox'>
+			Text
+		</div>
+	</div>
+</div>`
