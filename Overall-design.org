@@ -44,8 +44,7 @@ The AJAX implementation is simply an interface between the frontend and the rest
 Let's take a look at what happens if a user saves a new game in the frontend:
 
 1. the frontend sends an AJAX request to a file called ajax/newGame.php or something like that
-2. newGame.php does some basic testing to check whether the request is complete and syntactically correct, parses it and then calls a function provided by
-the Chess API
+2. newGame.php does some basic testing to check whether the request is complete and syntactically correct, parses it and then calls a function provided by the Chess API
 3. this function first checks asks the User Management if the user currently logged in has the permission to create a game in that database
 4. the User Management finds out who's currently logged in via the current Session and then looks up this user's permission using the Database API
 5. If the User Managemtn returns true, the Chess API now converts the game (which was sent in PGN) into the format it will be saved in in the database and checks whether it is actually a legal game.
