@@ -1,0 +1,19 @@
+* Introduction
+
+This document is intended to giva a brief overview on how web-chess is structured. If you are a developer, this should be quite interesting for you.
+Otherwise the stuff in here is probably not important for you, but of course it could still be interesting if you want to understand web-chess better.
+
+
+The whole project can be roughly divided into two major parts: the frontend and the backend.
+The frontend is the webpage the user actually sees, including all javascript libraries (e.g. jquery), so basically everythin that's executed on the client.
+
+The backend on the other hand is everythin running on the server, so all the php code.
+
+* The backend
+
+The backend consists of three major parts:
+ - the Chess API
+ - the User Management
+ - the server-side Ajax implementation
+
+** The Chess API
