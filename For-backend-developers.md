@@ -9,3 +9,11 @@ For defintitions like functions and classes, curly braces go into an extra line,
 Class names start with a capital letter always, functions and variables never do so.
 If a name is composed of several words, camelCase is used.
 Constants are completely in capitals and use underscores for seperation of different words.
+
+# Composer
+This project uses composer. If you haven't installed it yet, you can get it from http://getcomposer.org
+
+# Unit Testing
+We use PHPUnit. You don't have to install it manually since it is installed by composer.
+
+All Tests should go into tests/
