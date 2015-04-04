@@ -30,3 +30,28 @@ This means that you should use DocBlocks.
 See http://phpdoc.org for more information.
 
 Whenever you change any DocBlocks please also run phpdocumentor to update the documentation before you commit.
+
+# Exceptions
+Exception Codes:
+ * 0 - 99: General errors
+ * 100 - 199: Chess specific errors
+ * 200 - 299: Database specific errors
+
+This is the list of all Exception Codes currently used:
+ *   1: Unknown internal error
+ *   2: Null argument
+ *   3: Wrong argument count
+ *   4: Wrong argument type
+ *   5: Invalid argument value (general)
+ *   6: Invalid argument syntax (strings)
+ *   7: Numerical argument outside of allowed range
+ * 101: Trying to load impossible position (general)
+ * 102: Impossible position: one or two kings are missing
+ * 103: Impossible position: too many pieces of one kind
+ * 104: Impossible position: side not to move is in check
+ * 105: Impossible position: pawns on 1st or 8th rank
+ * 106: Invalid en passant square
+ * 110: Invalid FEN syntax
+ * 111: Invalid FEN syntax: no castling flags
+ * 112: Invalid FEN syntax: one or more ranks don't contain 8 squares
+ * 119: Invalid FEN syntax: wrong number of sections TODO: remove this!
