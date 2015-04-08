@@ -1,4 +1,0 @@
-*  Welcome to the web-chess wiki!
-
-** Setup
-For setup please refer to the README.
