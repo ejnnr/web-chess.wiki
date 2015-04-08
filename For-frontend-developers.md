@@ -20,12 +20,4 @@ The dialog will be invisible by default. To make it visible, add the class 'visi
 
 ## Naming guidelines
 Guidelines only valid for frontend programming:
-- IDs are not only the name of the element, but contain the whole path. Example:
-
-    <div id='outerBox'>
-	<div id='outerBox-innerBox'>
-	    <div id='outerBox-innerBox-anotherBox'>
-	        Text
-	    </div>
-	</div>
-    </div>
+- IDs are not only the name of the element, but contain the whole path.
