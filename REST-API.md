@@ -48,13 +48,13 @@ All resources that are accessible via GET can also be used with HEAD to return h
 |---------------------|---------------------------------------------------------------------------|
 | count               | The number of databases to retrieve                                       |
 | page                | The page number                                                           |
-| sort                | Either 'creationDate', 'lastUpdated', 'owner', 'gameCount' or 'name'      |
+| sort                | Either 'creationDate', 'modificationDate', 'owner', 'gameCount' or 'name' |
 | direction           | Either 'asc' or 'desc'                                                    |
 
 **Example Response:**
 
     {
-      "href": "http://web-chess.com/api/databases?count=2",
+      "href": "https://web-chess.com/api/databases?count=2",
       "type": "collection",
       "totalItemCount": 124,
       "nextUrl": "https://web-chess.com/databases?count=2&page=2",
@@ -75,4 +75,25 @@ All resources that are accessible via GET can also be used with HEAD to return h
           "gameCount": 523
         }
       ]
+    }
+
+`GET /databases/{id}`
+
+**Parameters**
+
+| Name                | Description                                                               |
+|---------------------|---------------------------------------------------------------------------|
+
+**Example Response:**
+
+    {
+      "href": "https://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb",
+      "type": "resource",
+      "name": "My own games",
+      "owner": "username123",
+      "ownerUrl": "https://web-chess.com/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
+      "gameCount": 104,
+      "gamesUrl": "https://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb/games",
+      "creationDate": "2012-08-04T12:26:02Z",
+      "modificationDate": "2014-11-27T18:45:56Z"
     }
