@@ -37,3 +37,42 @@ All resources that are accessible via GET can also be used with HEAD to return h
 | /user                        | PUT      | Overwrites the currently authenticated user                 |
 | /user                        | PATCH    | Changes specific properties of currently authenticated user |
 | /user                        | DELETE   | Deletes the currently authenticated user                    |
+
+## Details
+### Databases
+`GET /databases`
+
+**Parameters**
+
+| Name                | Description                                                               |
+|---------------------|---------------------------------------------------------------------------|
+| count               | The number of databases to retrieve                                       |
+| since               | This should be the id of the last database of the previous page. The new page will start at the next database |
+| sort                | Either 'creationDate', 'lastUpdated', 'owner', 'gameCount' or 'name'      |
+| direction           | Either 'asc' or 'desc'                                                    |
+
+**Example Response:**
+
+    {
+      "href": "http://web-chess.com/api/databases?count=2",
+      "type": "collection",
+      "totalItemCount": 2345,
+      "nextUrl": "http://web-chess.com/databases?count=2&since=784f5693-7a2a-4147-baee-fe4345c97e05",
+      "lastUrl": "http://web-chess.com/databases?count=2&since=42aaadea-cd6d-4679-b2c2-bf444fe82d73",
+      "items": [
+        {
+          "href": "http://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb",
+          "name": "My own games",
+          "owner": "username123",
+          "ownerUrl": "http://web-chess.com/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
+          "gameCount": 104
+        },
+        {
+          "href": "http://web-chess.com/api/databases/784f5693-7a2a-4147-baee-fe4345c97e05",
+          "name": "Grandmaster game collection 1",
+          "owner": "another_user",
+          "ownerUrl": "http://web-chess.com/api/users/9f5f69a8-9375-457c-82d7-1c07c15781c1",
+          "gameCount": 523
+        }
+      ]
+    }
