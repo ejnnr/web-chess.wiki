@@ -98,5 +98,6 @@ All resources that are accessible via GET can also be used with HEAD to return h
       "gameCount": 104,
       "gamesUrl": "https://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb/games",
       "creationDate": "2012-08-04T12:26:02Z",
-      "modificationDate": "2014-11-27T18:45:56Z"
+      "modificationDate": "2014-11-27T18:45:56Z",
+      "visibility": "shared"
     }
