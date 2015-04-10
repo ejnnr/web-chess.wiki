@@ -27,3 +27,13 @@ All resources that are accessible via GET can also be used with HEAD to return h
 | /databases/{id}/games/{id}   | PUT      | Overwrites the game                                         |
 | /databases/{id}/games/{id}   | PATCH    | Changes specific properties of the games                    |
 | /databases/{id}/games/{id}   | DELETE   | Deletes the game                                            |
+| /users                       | GET      | Returns a list of al users                                  |
+| /users                       | POST     | Creates a new user                                          |
+| /users/{id}                  | GET      | Returns a representation of the user {id}. If not authenticated as that user, only public information is shown.               |
+| /users/{id}                  | PUT      | Overwrites the user {id}                                    |
+| /users/{id}                  | PATCH    | Changes specific properties of user {id}                    |
+| /users/{id}                  | DELETE   | Deletes the user {id}                                       |
+| /user                        | GET      | Returns a representation of the currently authenticated user|
+| /user                        | PUT      | Overwrites the currently authenticated user                 |
+| /user                        | PATCH    | Changes specific properties of currently authenticated user |
+| /user                        | DELETE   | Deletes the currently authenticated user                    |
