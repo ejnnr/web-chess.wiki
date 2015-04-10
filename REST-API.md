@@ -47,7 +47,7 @@ All resources that are accessible via GET can also be used with HEAD to return h
 | Name                | Description                                                               |
 |---------------------|---------------------------------------------------------------------------|
 | count               | The number of databases to retrieve                                       |
-| since               | This should be the id of the last database of the previous page. The new page will start at the next database |
+| page                | The page number                                                           |
 | sort                | Either 'creationDate', 'lastUpdated', 'owner', 'gameCount' or 'name'      |
 | direction           | Either 'asc' or 'desc'                                                    |
 
@@ -56,9 +56,9 @@ All resources that are accessible via GET can also be used with HEAD to return h
     {
       "href": "http://web-chess.com/api/databases?count=2",
       "type": "collection",
-      "totalItemCount": 2345,
-      "nextUrl": "http://web-chess.com/databases?count=2&since=784f5693-7a2a-4147-baee-fe4345c97e05",
-      "lastUrl": "http://web-chess.com/databases?count=2&since=42aaadea-cd6d-4679-b2c2-bf444fe82d73",
+      "totalItemCount": 124,
+      "nextUrl": "http://web-chess.com/databases?count=2&page=2",
+      "lastUrl": "http://web-chess.com/databases?count=2&page=62",
       "items": [
         {
           "href": "http://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb",
