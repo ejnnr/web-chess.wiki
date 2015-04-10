@@ -40,6 +40,7 @@ All resources that are accessible via GET can also be used with HEAD to return h
 
 ## Details
 ### Databases
+#### List databases
 `GET /databases`
 
 **Parameters**
@@ -76,6 +77,8 @@ All resources that are accessible via GET can also be used with HEAD to return h
         }
       ]
     }
+
+#### Retitrieve one database
 
 `GET /databases/{id}`
 
