@@ -57,21 +57,21 @@ All resources that are accessible via GET can also be used with HEAD to return h
       "href": "http://web-chess.com/api/databases?count=2",
       "type": "collection",
       "totalItemCount": 124,
-      "nextUrl": "http://web-chess.com/databases?count=2&page=2",
-      "lastUrl": "http://web-chess.com/databases?count=2&page=62",
+      "nextUrl": "https://web-chess.com/databases?count=2&page=2",
+      "lastUrl": "https://web-chess.com/databases?count=2&page=62",
       "items": [
         {
-          "href": "http://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb",
+          "href": "https://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb",
           "name": "My own games",
           "owner": "username123",
-          "ownerUrl": "http://web-chess.com/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
+          "ownerUrl": "https://web-chess.com/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
           "gameCount": 104
         },
         {
-          "href": "http://web-chess.com/api/databases/784f5693-7a2a-4147-baee-fe4345c97e05",
+          "href": "https://web-chess.com/api/databases/784f5693-7a2a-4147-baee-fe4345c97e05",
           "name": "Grandmaster game collection 1",
           "owner": "another_user",
-          "ownerUrl": "http://web-chess.com/api/users/9f5f69a8-9375-457c-82d7-1c07c15781c1",
+          "ownerUrl": "https://web-chess.com/api/users/9f5f69a8-9375-457c-82d7-1c07c15781c1",
           "gameCount": 523
         }
       ]
