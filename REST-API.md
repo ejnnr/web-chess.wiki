@@ -78,7 +78,7 @@ All resources that are accessible via GET can also be used with HEAD to return h
       ]
     }
 
-#### Retitrieve one database
+#### Retrieve one database
 
 `GET /databases/{id}`
 
