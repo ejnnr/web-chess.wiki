@@ -6,6 +6,7 @@ This is the draft for the format that will be used for tranferring games between
 * A parser should not need any very specfic knowledge about the rules of chess, like a legal move generator, to parse games in JCF
 * Any game saved in PGN should be convertable to JCF without loss of information
 * JCF should be very well suited for annotated games
+* Focus should be on readability and convenience, not on disk spcae consumption. Therefor this format isn't suited for storing large amounts of games.
 
 ## Example game
 
