@@ -146,8 +146,8 @@ All resources that are accessible via GET can also be used with HEAD to return h
 **Example Response:**
 
     {
-        "_href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/fb761905-3f15-453f-842b-cc64f1a72b68",
-        "_type": "resource",
+        "href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/fb761905-3f15-453f-842b-cc64f1a72b68",
+        "type": "resource",
         "creationDate": "2013-03-29T20:34:24Z",
         "modificationDate": "2013-03-29T20:34:24Z",
         "databaseUrl": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461",
