@@ -77,6 +77,16 @@ This is the draft for the format that will be used for tranferring games between
         ]
     }
 
+## General
+* Whitespaces (except for those in strings of course) aren't important. If you intend the file to be read by humans, you should probably use line breaks and indentation, but otherwise you don't need them.
+* Remember that JSON requires double quotes for strings!
+* If any optional property of an object doesn't have a value, it is ommitted (instead of beeing set to null).
+
+### Representation of dates, colors, ...
+* Use ISO 8601 for dates and times
+* Colors are strings of the hexadecimal value of the color (as RGB), e.g. "ffffff" for white. Use lowercase letters.
+
+
 ## Possible headers
 
 * eventInfo
