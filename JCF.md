@@ -120,6 +120,7 @@ This example only shows some of the possible headers.
 'Commands' in JCF aren't really commands but rather additional properties of a move, that will usually be ommitted and can often take parameters. Only things that can safely be ignored without too much missing information should be commands. Anything important (like promotion) is therefor a property of the move object. Parsers may ignore commands, but of course some information will be lost by doing so.
 
 Every move object can have a 'commands' array containing a list of command objects. A command object looks as follows:
+    
     {
         "command": "command name",
         "parameters": {
