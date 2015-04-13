@@ -19,11 +19,21 @@ This is the draft for the format that will be used for tranferring games between
             },
             "whiteInfo": {
                 "name": "John Doe",
-                "elo": 4126
+                "ratings": [
+                    {
+                        "name": "ELO",
+                        "value": 4126
+                    }
+                ]
             },
             "blackInfo": {
                 "name": "Alien X-3552",
-                "elo": 104
+                "ratings": [
+                    {
+                        "name": "Gnarbalog",
+                        "value": 104
+                    }
+                ]
             },
             "termination": "time",
             "result": 1
@@ -66,8 +76,6 @@ This is the draft for the format that will be used for tranferring games between
             }
         ]
     }
-
-This example only shows some of the possible headers.
 
 ## Possible headers
 
