@@ -5,7 +5,6 @@ This is the draft for the format that will be used for tranferring games between
 ## Example game
 
     {
-        "_commentsUrl": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/fb761905-3f15-453f-842b-cc64f1a72b68/comments",
         "gameInfo": {
             "eventInfo": {
                 "event": "Some tournament",
@@ -63,3 +62,40 @@ This is the draft for the format that will be used for tranferring games between
     }
 
 This example only shows some of the possible headers.
+
+## Possible headers
+
+* eventInfo
+ * event
+ * site
+ * eventDate
+ * date
+ * type
+ * board
+ * time
+ * timeControl
+ * startingPosition
+* whiteInfo
+ * name
+ * rating
+ * country
+ * team
+ * title
+ * type
+* blackInfo
+ * name
+ * rating
+ * team
+ * title
+ * type
+* annotatorInfo
+ * name
+ * rating
+ * contact
+ * country
+* openingInfo
+ * name
+ * ECO
+* outcome
+ * termination
+ * result
