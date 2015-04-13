@@ -2,6 +2,11 @@
 
 This is the draft for the format that will be used for tranferring games between the REST API and the frontend.
 
+## Goals
+* A parser should not need any very specfic knowledge about the rules of chess, like a legal move generator, to parse games in JCF
+* Any game saved in PGN should be convertable to JCF without loss of information
+* JCF should be very well suited for annotated games
+
 ## Example game
 
     {
@@ -68,34 +73,73 @@ This example only shows some of the possible headers.
 * eventInfo
  * event
  * site
- * eventDate
- * date
- * type
- * board
- * time
- * timeControl
- * startingPosition
+ * eventDate (ISO 8601)
+ * date (ISO 8601)
+ * type: OTB, online, ... (TODO: specify exact names of differnt types)
+ * boardNumber
+ * timeControl (TODO: specify format)
+ * startingPosition: as a FEN (TODO: support other formats?)
 * whiteInfo
  * name
- * rating
- * country
+ * ratings: array:
+    [
+        {
+            "name": "ELO",
+            "value": 2432
+        },
+        {
+            "name": "DWZ",
+            "value": 2398
+        }
+    ]
+ * country TODO: use ISO 3166-1?
  * team
- * title
- * type
-* blackInfo
+ * title: 'WM', 'GM', 'IM', 'FM', 'NM'
+ * type: (engine, human) TODO: specify exact values
+* blackInfo (see whiteInfo)
  * name
  * rating
  * team
  * title
  * type
-* annotatorInfo
+* annotatorInfo (see whiteInfo)
  * name
  * rating
  * contact
+  * email
  * country
 * openingInfo
  * name
  * ECO
 * outcome
- * termination
- * result
+ * termination TODO: specify possible values
+ * result: 1 (white win), 0.5 (draw), 0 (black win) or -1 (no result)
+
+## Commands
+
+'Commands' in JCF aren't really commands but rather additional properties of a move, that will usually be ommitted and can often take parameters. Only things that can safely be ignored without too much missing information should be commands. Anything important (like promotion) is therefor a property of the move object. Parsers may ignore commands, but of course some information will be lost by doing so.
+
+Every move object can have a 'commands' array containing a list of command objects. A command object looks as follows:
+    {
+        "command": "command name",
+        "parameters": {
+            "parameter1Name": "value1",
+            "parameter2Name": 25,
+            "parameter3Name": [
+                "value",
+                "other value"
+            ]
+        }
+    }
+
+However most commands don't take that many arguments or even none at all.
+
+### List of commands
+| command         | parameters                                | description                                  |
+|-----------------|-------------------------------------------|----------------------------------------------|
+| timeAfter       | string: time                              | the time the player had on his clock after making the move |
+| timeSpent       | string: time                              | the time spent on the move                   |
+| highlight       | string: square, string: color, (optional) string: text | highights a square in a color and shows _text_ when hovering over that square *in the position after the move) |
+| arrow           | string: from, string: to, string: color   | shows an arrow from a square to another one  |
+| diagram         |                                           | show a diagram after this move when exporting the game |
+| evaluation      | {string: engine, number: value}           | the evaluation given to the position after the move |
