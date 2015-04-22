@@ -1,13 +1,3 @@
-# Development cycle
+# Branching model
 
-NOTE: RIGHT NOW NONE OF THIS IS VALID. THERE'S ONLY THE MASTER BRANCH. ALL OF THIS WILL BE USED FROM VERSION 0.1 ONWARDS.
-
-## Version naming scheme
-major.minor.fix
-
-* major: Changes only when there's a big change usually involoving important new features
-* minor: A new minor version usually adds one or several new features, but it can simply improve some things under the hood as well
-* fix: No new features, only bug fixes.
-
-## Workflow
-We use git flow. If you're not familiar with that, please read http://nvie.com/posts/a-successful-git-branching-model/
+The branching workflow used for web-chess is [hubflow](http://datasift.github.io/gitflow/), a fork of [gitflow](http://nvie.com/posts/a-successful-git-branching-model/) including integration with Github. We strongly recommend you to use the [hubflow tools](https://github.com/datasift/gitflow) to ease development.
