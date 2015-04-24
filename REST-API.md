@@ -9,6 +9,10 @@ As of now there is only the Web App as a client, but in the future there might b
 
 The REST API is only available in JSON. The entrypoint is /api. If you want to use another one, e.g. a subdomain, use .htaccess to do so.
 
+## Authentication
+
+The API uses HTTP Basic Authentication. Therefore it schould NEVER be used without TLS encryption! The password will be sent in clear text on each request otherwise.
+
 ## List of resources
 
 All resources that are accessible via GET can also be used with HEAD to return headers only. If a method for a resource is not listed below, that means, that it can't be used for that resource and will probably return an error message.
@@ -33,10 +37,14 @@ All resources that are accessible via GET can also be used with HEAD to return h
 | /users/{id}                  | PUT      | Overwrites the user {id}                                    |
 | /users/{id}                  | PATCH    | Changes specific properties of user {id}                    |
 | /users/{id}                  | DELETE   | Deletes the user {id}                                       |
+| /users/{id}/databases        | GET      | Returns a list of databases belonging to the user {id}      |
+| _/users/{id}/databases_      | _POST_   | _DOESN'T EXIST. Use /databases instead_                     |
 | /user                        | GET      | Returns a representation of the currently authenticated user|
 | /user                        | PUT      | Overwrites the currently authenticated user                 |
 | /user                        | PATCH    | Changes specific properties of currently authenticated user |
 | /user                        | DELETE   | Deletes the currently authenticated user                    |
+| /user/databases              | GET      | Returns a list of databases belonging to the authenticated user|
+| _/user/databases_            | _POST_   | _DOESN'T EXIST. Use /databases instead_                     |
 
 ## Details
 ### Databases
