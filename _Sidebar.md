@@ -6,7 +6,8 @@
 #### [Overview](https://github.com/jupiter24/web-chess/wiki/Overview)
 #### [Developer setup](https://github.com/jupiter24/web-chess/wiki/Developer-setup)
 #### [Coding Guidelines](https://github.com/jupiter24/web-chess/wiki/Coding-Guidelines)
-#### [Development cycle](https://github.com/jupiter24/web-chess/wiki/Development-cycle)
+#### [[Branching model]]
+#### [[Versioning]]
 #### [[The REST API|REST API]]
 #### [[JSON chess format|JCF]]
 #### [For frontend developers](https://github.com/jupiter24/web-chess/wiki/For-frontend-developers)
