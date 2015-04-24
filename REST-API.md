@@ -218,4 +218,33 @@ All resources that are accessible via GET can also be used with HEAD to return h
             ]
         }
     }
-        
+### Users
+#### Get a list of users
+`GET /users`
+
+**Paramters**
+
+| Name                | Description                                                               |
+|---------------------|---------------------------------------------------------------------------|
+| count               | The number of users to retrieve                                           |
+| page                | The page number                                                           |
+| sort                | Either 'name', 'creationDate' or 'lastActive'                             |
+| direction           | Either 'asc' or 'desc'                                                    |
+
+**Example Response:**
+
+    {
+        "href": "http://web-chess.com/api/users",
+        "type": "collection",
+        "totalItemCount": 56,
+        "nextUrl": "http://web-chess.com/api/users?count=2&page=2",
+        "lastUrl": "http://web-chess.com/api/users&count=2&page=28",
+        "items": {
+            {
+                "href": "http://web-chess.com/api/users/ee648436-473c-46c7-a499-15b5c69e6a28",
+            },
+            {
+                "href": "http://web-chess.com/api/users/a228d7e7-0c8b-4c45-a3f7-c42bc225bd99",
+            }
+        }
+    }
