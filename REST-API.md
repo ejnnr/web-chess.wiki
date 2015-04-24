@@ -11,7 +11,7 @@ The REST API is only available in JSON. The entrypoint is /api. If you want to u
 
 ## Authentication
 
-The API uses HTTP Basic Authentication. Therefore it schould NEVER be used without TLS encryption! The password will be sent in clear text on each request otherwise.
+The API uses HTTP Basic Authentication. Therefore it should NEVER be used without TLS encryption! The password will be sent in clear text on each request otherwise.
 
 ## List of resources
 
@@ -50,6 +50,8 @@ All resources that are accessible via GET can also be used with HEAD to return h
 ### Databases
 #### List databases
 `GET /databases`
+`GET /users/{id}/databases`
+`GET /user/databases`
 
 **Parameters**
 
@@ -110,7 +112,7 @@ All resources that are accessible via GET can also be used with HEAD to return h
       "visibility": "shared"
     }
 
-#### Get a list of game
+#### Get a list of games
 `GET /databases/{id}/games`
 
 **Parameters**
