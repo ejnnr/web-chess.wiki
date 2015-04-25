@@ -224,6 +224,8 @@ All resources that are accessible via GET can also be used with HEAD to return h
 }
 ```
 
+(For more information about the format the actual game is transferred in see [[JCF]])
+
 ### Users
 #### Get a list of users
 `GET /users`
@@ -248,11 +250,49 @@ All resources that are accessible via GET can also be used with HEAD to return h
     "lastUrl": "http://example.org/api/users&count=2&page=28",
     "items": [
         {
-            "href": "http://example.org/api/users/ee648436-473c-46c7-a499-15b5c69e6a28",
+            "href": "https://example.org/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
+            "name": "username123"
         },
         {
             "href": "http://example.org/api/users/a228d7e7-0c8b-4c45-a3f7-c42bc225bd99",
+            "name": "user2"
         }
     ]
+}
+```
+
+#### Get a single user
+`GET /user`
+`GET /users/{id}`
+
+**Paramters**
+
+| Name                | Description                                                               |
+|---------------------|---------------------------------------------------------------------------|
+
+**Example Response:**
+
+```JSON
+{
+    "href": "http://example.org/api/user",
+    "type": "resource",
+    "name": "username123",
+    "fullName": "John Doe",
+    "lastActive": "2015-09-23T09:28:19Z",
+    "creationDate": "2012-02-25T18:58:02Z",
+    "roles": [
+        "admin",
+        "user"
+    ],
+    "ratings": [
+        {
+            "name": "ELO",
+            "value": 2351
+        }
+    ],
+    "contact": {
+        "email": "email@example.org"
+    },
+    "title": "FM"
 }
 ```
