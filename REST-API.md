@@ -66,24 +66,24 @@ All resources that are accessible via GET can also be used with HEAD to return h
 **Example Response:**
 ```JSON
 {
-    "href": "https://web-chess.com/api/databases?count=2",
+    "href": "https://example.org/api/databases?count=2",
     "type": "collection",
     "totalItemCount": 124,
-    "nextUrl": "https://web-chess.com/databases?count=2&page=2",
-    "lastUrl": "https://web-chess.com/databases?count=2&page=62",
+    "nextUrl": "https://example.org/databases?count=2&page=2",
+    "lastUrl": "https://example.org/databases?count=2&page=62",
     "items": [
         {
-            "href": "https://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb",
+            "href": "https://example.org/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb",
             "name": "My own games",
             "owner": "username123",
-            "ownerUrl": "https://web-chess.com/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
+            "ownerUrl": "https://example.org/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
             "gameCount": 104
         },
         {
-            "href": "https://web-chess.com/api/databases/784f5693-7a2a-4147-baee-fe4345c97e05",
+            "href": "https://example.org/api/databases/784f5693-7a2a-4147-baee-fe4345c97e05",
             "name": "Grandmaster game collection 1",
             "owner": "another_user",
-            "ownerUrl": "https://web-chess.com/api/users/9f5f69a8-9375-457c-82d7-1c07c15781c1",
+            "ownerUrl": "https://example.org/api/users/9f5f69a8-9375-457c-82d7-1c07c15781c1",
             "gameCount": 523
         }
     ]
@@ -102,13 +102,13 @@ All resources that are accessible via GET can also be used with HEAD to return h
 
 ```JSON
 {
-    "href": "https://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb",
+    "href": "https://example.org/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb",
     "type": "resource",
     "name": "My own games",
     "owner": "username123",
-    "ownerUrl": "https://web-chess.com/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
+    "ownerUrl": "https://example.org/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
     "gameCount": 104,
-    "gamesUrl": "https://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb/games",
+    "gamesUrl": "https://example.org/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb/games",
     "creationDate": "2012-08-04T12:26:02Z",
     "modificationDate": "2014-11-27T18:45:56Z",
     "visibility": "shared"
@@ -132,20 +132,20 @@ All resources that are accessible via GET can also be used with HEAD to return h
 
 ```JSON
 {
-    "href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games",
+    "href": "https://example.org/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games",
     "type": "collection",
     "totalItemCount": 34,
-    "nextUrl": "https://web-chess.com/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games?count=2&page=2",
-    "lastUrl": "https://web-chess.com/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games?count=2&page=17",
+    "nextUrl": "https://example.org/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games?count=2&page=2",
+    "lastUrl": "https://example.org/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games?count=2&page=17",
     "items": [
         {
-            "href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/2ff10beb-ab3e-413e-be8c-420082606ee2",
+            "href": "https://example.org/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/2ff10beb-ab3e-413e-be8c-420082606ee2",
         },
         {
-            "href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/2e989594-0a38-4862-851c-01dd89e1e662",
+            "href": "https://example.org/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/2e989594-0a38-4862-851c-01dd89e1e662",
         }
     ],
-    "databaseUrl": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461"
+    "databaseUrl": "https://example.org/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461"
 }
 ```        
 
@@ -160,11 +160,11 @@ All resources that are accessible via GET can also be used with HEAD to return h
 **Example Response:**
 ```JSON
 {
-    "href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/fb761905-3f15-453f-842b-cc64f1a72b68",
+    "href": "https://example.org/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/fb761905-3f15-453f-842b-cc64f1a72b68",
     "type": "resource",
     "creationDate": "2013-03-29T20:34:24Z",
     "modificationDate": "2013-03-29T20:34:24Z",
-    "databaseUrl": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461",
+    "databaseUrl": "https://example.org/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461",
     "JCF": {
         "gameInfo": {
             "eventInfo": {
@@ -241,17 +241,17 @@ All resources that are accessible via GET can also be used with HEAD to return h
 
 ```JSON
 {
-    "href": "http://web-chess.com/api/users",
+    "href": "http://example.org/api/users",
     "type": "collection",
     "totalItemCount": 56,
-    "nextUrl": "http://web-chess.com/api/users?count=2&page=2",
-    "lastUrl": "http://web-chess.com/api/users&count=2&page=28",
+    "nextUrl": "http://example.org/api/users?count=2&page=2",
+    "lastUrl": "http://example.org/api/users&count=2&page=28",
     "items": [
         {
-            "href": "http://web-chess.com/api/users/ee648436-473c-46c7-a499-15b5c69e6a28",
+            "href": "http://example.org/api/users/ee648436-473c-46c7-a499-15b5c69e6a28",
         },
         {
-            "href": "http://web-chess.com/api/users/a228d7e7-0c8b-4c45-a3f7-c42bc225bd99",
+            "href": "http://example.org/api/users/a228d7e7-0c8b-4c45-a3f7-c42bc225bd99",
         }
     ]
 }
