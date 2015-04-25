@@ -19,6 +19,7 @@ All resources that are accessible via GET can also be used with HEAD to return h
 
 | Resource URL                 | Method   | Description                                                 |
 |------------------------------|----------|-------------------------------------------------------------|
+| /                            | GET      | Returns list of all available endpoints                     |
 | /databases                   | GET      | Returns a list of databases available to the authenticated user |
 | /databases                   | POST     | Creates a new database owned by the authenticated user      |
 | /databases/{id}              | GET      | Returns a representation of the database {id}               |
