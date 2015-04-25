@@ -130,6 +130,7 @@ All resources that are accessible via GET can also be used with HEAD to return h
 
 **Example Response:**
 
+```JSON
 {
     "href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games",
     "type": "collection",
@@ -245,13 +246,13 @@ All resources that are accessible via GET can also be used with HEAD to return h
     "totalItemCount": 56,
     "nextUrl": "http://web-chess.com/api/users?count=2&page=2",
     "lastUrl": "http://web-chess.com/api/users&count=2&page=28",
-    "items": {
+    "items": [
         {
             "href": "http://web-chess.com/api/users/ee648436-473c-46c7-a499-15b5c69e6a28",
         },
         {
             "href": "http://web-chess.com/api/users/a228d7e7-0c8b-4c45-a3f7-c42bc225bd99",
         }
-    }
+    ]
 }
 ```
