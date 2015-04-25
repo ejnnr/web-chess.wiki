@@ -64,31 +64,31 @@ All resources that are accessible via GET can also be used with HEAD to return h
 | direction           | Either 'asc' or 'desc'                                                    |
 
 **Example Response:**
-
-    {
-      "href": "https://web-chess.com/api/databases?count=2",
-      "type": "collection",
-      "totalItemCount": 124,
-      "nextUrl": "https://web-chess.com/databases?count=2&page=2",
-      "lastUrl": "https://web-chess.com/databases?count=2&page=62",
-      "items": [
+```JSON
+{
+    "href": "https://web-chess.com/api/databases?count=2",
+    "type": "collection",
+    "totalItemCount": 124,
+    "nextUrl": "https://web-chess.com/databases?count=2&page=2",
+    "lastUrl": "https://web-chess.com/databases?count=2&page=62",
+    "items": [
         {
-          "href": "https://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb",
-          "name": "My own games",
-          "owner": "username123",
-          "ownerUrl": "https://web-chess.com/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
-          "gameCount": 104
+            "href": "https://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb",
+            "name": "My own games",
+            "owner": "username123",
+            "ownerUrl": "https://web-chess.com/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
+            "gameCount": 104
         },
         {
-          "href": "https://web-chess.com/api/databases/784f5693-7a2a-4147-baee-fe4345c97e05",
-          "name": "Grandmaster game collection 1",
-          "owner": "another_user",
-          "ownerUrl": "https://web-chess.com/api/users/9f5f69a8-9375-457c-82d7-1c07c15781c1",
-          "gameCount": 523
+            "href": "https://web-chess.com/api/databases/784f5693-7a2a-4147-baee-fe4345c97e05",
+            "name": "Grandmaster game collection 1",
+            "owner": "another_user",
+            "ownerUrl": "https://web-chess.com/api/users/9f5f69a8-9375-457c-82d7-1c07c15781c1",
+            "gameCount": 523
         }
-      ]
-    }
-
+    ]
+}
+```
 #### Retrieve one database
 
 `GET /databases/{id}`
@@ -100,18 +100,20 @@ All resources that are accessible via GET can also be used with HEAD to return h
 
 **Example Response:**
 
-    {
-      "href": "https://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb",
-      "type": "resource",
-      "name": "My own games",
-      "owner": "username123",
-      "ownerUrl": "https://web-chess.com/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
-      "gameCount": 104,
-      "gamesUrl": "https://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb/games",
-      "creationDate": "2012-08-04T12:26:02Z",
-      "modificationDate": "2014-11-27T18:45:56Z",
-      "visibility": "shared"
-    }
+```JSON
+{
+    "href": "https://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb",
+    "type": "resource",
+    "name": "My own games",
+    "owner": "username123",
+    "ownerUrl": "https://web-chess.com/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
+    "gameCount": 104,
+    "gamesUrl": "https://web-chess.com/api/databases/6308ecb7-00cc-4b5c-95a3-ff00d9e76fbb/games",
+    "creationDate": "2012-08-04T12:26:02Z",
+    "modificationDate": "2014-11-27T18:45:56Z",
+    "visibility": "shared"
+}
+```
 
 #### Get a list of games
 `GET /databases/{id}/games`
@@ -128,23 +130,23 @@ All resources that are accessible via GET can also be used with HEAD to return h
 
 **Example Response:**
 
-    {
-        "href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games",
-        "type": "collection",
-        "totalItemCount": 34,
-        "nextUrl": "https://web-chess.com/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games?count=2&page=2",
-        "lastUrl": "https://web-chess.com/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games?count=2&page=17",
-        "items": [
-            {
-              "href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/48b6b11d-2d5d-4b1e-b427-1f57443df75b",
-            },
-            {
-              "href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/2e989594-0a38-4862-851c-01dd89e1e662",
-            }
-        ],
-        "databaseUrl": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461"
-    }
-        
+{
+    "href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games",
+    "type": "collection",
+    "totalItemCount": 34,
+    "nextUrl": "https://web-chess.com/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games?count=2&page=2",
+    "lastUrl": "https://web-chess.com/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games?count=2&page=17",
+    "items": [
+        {
+            "href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/2ff10beb-ab3e-413e-be8c-420082606ee2",
+        },
+        {
+            "href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/2e989594-0a38-4862-851c-01dd89e1e662",
+        }
+    ],
+    "databaseUrl": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461"
+}
+```        
 
 #### Get a game
 `GET /databases/{id}/games/{id}`
@@ -155,70 +157,72 @@ All resources that are accessible via GET can also be used with HEAD to return h
 |---------------------|---------------------------------------------------------------------------|
 
 **Example Response:**
-
-    {
-        "href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/fb761905-3f15-453f-842b-cc64f1a72b68",
-        "type": "resource",
-        "creationDate": "2013-03-29T20:34:24Z",
-        "modificationDate": "2013-03-29T20:34:24Z",
-        "databaseUrl": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461",
-        "JCF": {
-            "gameInfo": {
-                "eventInfo": {
-                    "event": "Some tournament",
-                    "site": "Alpha Centauri",
-                    "date": "2328-06-23"
-                },
-                "whiteInfo": {
-                    "name": "John Doe",
-                    "elo": 4126
-                },
-                "blackInfo": {
-                    "name": "Alien X-3552",
-                    "elo": 104
-                },
-                "termination": "time",
-                "result": 1
+```JSON
+{
+    "href": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461/games/fb761905-3f15-453f-842b-cc64f1a72b68",
+    "type": "resource",
+    "creationDate": "2013-03-29T20:34:24Z",
+    "modificationDate": "2013-03-29T20:34:24Z",
+    "databaseUrl": "https://web-chess.com/api/databases/94679a79-3bed-45b3-95d7-13902e4c5461",
+    "JCF": {
+        "gameInfo": {
+            "eventInfo": {
+                "event": "Some tournament",
+                "site": "Alpha Centauri",
+                "date": "2328-06-23"
             },
-            "moves": [
-                {
-                    "from": "b1",
-                    "to": "a3",
-                    "comment": "What an excellent move! The knight is very well placed on a3 and seriously pressurizes the black kingside.",
-                    "NAG": [
-                        3
+            "whiteInfo": {
+                "name": "John Doe",
+                "elo": 4126
+            },
+            "blackInfo": {
+                "name": "Alien X-3552",
+                "elo": 104
+            },
+            "termination": "time",
+            "result": 1
+        },
+        "moves": [
+            {
+                "from": "b1",
+                "to": "a3",
+                "comment": "What an excellent move! The knight is very well placed on a3 and seriously pressurizes the black kingside.",
+                "NAG": [
+                    3
+                ]
+            },
+            {
+                "from": "e7",
+                "to": "e5",
+                "comment": "Black is helpless against his oppnonents attack. This move only makes things worse because it weakens the black king.",
+                "NAG": [
+                    2
+                ],
+                "variations": [
+                    [
+                        {
+                            "from": "g8",
+                            "to": "h6",
+                            "comment": "This would have been the correct answer, protecting the vulnerable f7 square"
+                        },
+                        {
+                            "from": "a3",
+                            "to": "c4",
+                            "comment": "But after this move, black can basically resign"
+                        }
                     ]
-                },
-                {
-                    "from": "e7",
-                    "to": "e5",
-                    "comment": "Black is helpless against his oppnonents attack. This move only makes things worse because it weakens the black king.",
-                    "NAG": [
-                        2
-                    ],
-                    "variations": [
-                        [
-                            {
-                                "from": "g8",
-                                "to": "h6",
-                                "comment": "This would have been the correct answer, protecting the vulnerable f7 square"
-                            },
-                            {
-                                "from": "a3",
-                                "to": "c4",
-                                "comment": "But after this move, black can basically resign"
-                            }
-                        ]
-                    ]
-                },
-                {
-                    "from": "g1",
-                    "to": "h3",
-                    "comment": "Bringing the other knight into the attack. Black seemed to be so irritated by his oppnonents moves, that he lost on time."
-                }
-            ]
-        }
+                ]
+            },
+            {
+                "from": "g1",
+                "to": "h3",
+                "comment": "Bringing the other knight into the attack. Black seemed to be so irritated by his oppnonents moves, that he lost on time."
+            }
+        ]
     }
+}
+```
+
 ### Users
 #### Get a list of users
 `GET /users`
@@ -234,18 +238,20 @@ All resources that are accessible via GET can also be used with HEAD to return h
 
 **Example Response:**
 
-    {
-        "href": "http://web-chess.com/api/users",
-        "type": "collection",
-        "totalItemCount": 56,
-        "nextUrl": "http://web-chess.com/api/users?count=2&page=2",
-        "lastUrl": "http://web-chess.com/api/users&count=2&page=28",
-        "items": {
-            {
-                "href": "http://web-chess.com/api/users/ee648436-473c-46c7-a499-15b5c69e6a28",
-            },
-            {
-                "href": "http://web-chess.com/api/users/a228d7e7-0c8b-4c45-a3f7-c42bc225bd99",
-            }
+```JSON
+{
+    "href": "http://web-chess.com/api/users",
+    "type": "collection",
+    "totalItemCount": 56,
+    "nextUrl": "http://web-chess.com/api/users?count=2&page=2",
+    "lastUrl": "http://web-chess.com/api/users&count=2&page=28",
+    "items": {
+        {
+            "href": "http://web-chess.com/api/users/ee648436-473c-46c7-a499-15b5c69e6a28",
+        },
+        {
+            "href": "http://web-chess.com/api/users/a228d7e7-0c8b-4c45-a3f7-c42bc225bd99",
         }
     }
+}
+```
