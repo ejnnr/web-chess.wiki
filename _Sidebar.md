@@ -1,14 +1,16 @@
 **For Users**
-* [User-FAQ|FAQ]
+* [[FAQ|User-FAQ]]
+
 **For Admins**
-* [Setup]
+* [[Setup]]
+
 **For Developers**
-* [Overview]
-* [Developer setup]
-* [Coding Guidelines]
+* [[Overview]]
+* [[Developer setup]]
+* [[Coding Guidelines]]
 * [[Branching model]]
 * [[Versioning]]
 * [[The REST API|REST API]]
 * [[JSON chess format|JCF]]
-* [For frontend developers]
-* [For backend developers]
+* [[For frontend developers]]
+* [[For backend developers]]
