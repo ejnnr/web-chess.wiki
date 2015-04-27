@@ -10,3 +10,17 @@ The following names are supported:
 * `DWZ`
 * `ECF`
 * `ICCF`
+
+**Example:**
+```JSON
+[
+    {
+        "name": "ELO",
+        "value": 1894,
+    },
+    {
+        "name": "USCF",
+        "value": 1903
+    }
+]
+```
