@@ -19,7 +19,13 @@
 * [[Authorization]]
 
 **Models and Formats**
+* [[IDs]]
 * [[JSON chess format|JCF]]
+* [[User Model]]
+* [[Dates]]
+* [[Ratings]]
+* [[Contact]]
+* [[Titles]]
 
 **API**
 * [[The REST API|REST API]]
