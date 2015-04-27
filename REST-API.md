@@ -115,6 +115,26 @@ All resources that are accessible via GET can also be used with HEAD to return h
 }
 ```
 
+#### Create a new database
+
+`POST /databases`
+
+**Parameters**
+
+| Name                | Description                                                               |
+|---------------------|---------------------------------------------------------------------------|
+
+**Example Request:**
+
+```JSON
+{
+    "name": "My own games",
+    "publicAccessLevel": 0
+}
+```
+
+The Response contains a complete JSON representation of the newly created database - the same you would get if you issued `GET /databases/{id}`.
+
 #### Get a list of games
 `GET /databases/{id}/games`
 
