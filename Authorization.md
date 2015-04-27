@@ -1,4 +1,4 @@
-# Authoization
+# Authorization
 
 ## Roles
 
