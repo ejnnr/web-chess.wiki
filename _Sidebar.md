@@ -5,7 +5,6 @@
 * [[Setup]]
 
 #### For Developers
-* [[Overview]]
 
 **Contributing**
 * [[Developer setup]]
@@ -14,6 +13,10 @@
 * [[Versioning]]
 * [[For frontend developers]]
 * [[For backend developers]]
+
+**How it works**
+* [[Overview]]
+* [[Authorization]]
 
 **Models and Formats**
 * [[JSON chess format|JCF]]
