@@ -12,6 +12,7 @@ The summary representation, i.e. a shortened form of the full representation, lo
 {
     "href": "https://example.org/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
     "databasesUrl": "https://example.org/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419/databases",
+    "avatarUrl": "https://example.org/avatar/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
     "name": "username123",
     "email": "email@example.org",
     "fullName": "John Doe",
