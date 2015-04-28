@@ -2,6 +2,8 @@
 
 THIS IS ONLY A DRAFT AND NOT IMPLEMENTED YET. IT WILL PROBABLY CHANGE QUITE A LOT.
 
+FOR MOST UP-TO-DATE VERSION HAVE A LOOK INSIDE THE 'MODELS AND FORMATS' CATEGORY.
+
 This is the full documentation of the RESTful API used by web-chess for communication between server and client.
 As of now there is only the Web App as a client, but in the future there might be other ones, for example to facilitate integration with common chess programs.
 
