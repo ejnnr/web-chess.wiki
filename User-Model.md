@@ -10,7 +10,8 @@ The summary representation, i.e. a shortened form of the full representation, lo
 
 ```JSON
 {
-    "id": 2352,
+    "href": "https://example.org/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419",
+    "databasesUrl": "https://example.org/api/users/2afcfff2-6fcd-4715-9c2b-a1861aa8a419/databases",
     "name": "username123",
     "email": "email@example.org",
     "fullName": "John Doe",
@@ -37,7 +38,6 @@ You might want to have a closer look at [[dates]], [[ratings]], [[contact]] and 
 
 | Name       | Validation                | Description                                                 |
 |------------|---------------------------|-------------------------------------------------------------|
-| id         | integer                   | The unique id of the user                                   |
 | name       | alphanumeric, dashes and underscores; max: 255 | The login name of the user             |
 | email      | existing email address    | The users main email address                                |
 | fullName   | letters, whitespaces, dots| The full name of the user (optional)                        |
