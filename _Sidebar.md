@@ -22,6 +22,8 @@
 * [[IDs]]
 * [[JSON chess format|JCF]]
 * [[User Model]]
+* [[Database Model]]
+* [[Game]]
 * [[Dates]]
 * [[Ratings]]
 * [[Contact]]
