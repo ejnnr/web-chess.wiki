@@ -9,7 +9,7 @@ This project uses composer. If you haven't installed it yet, you can get it from
 We use PHPUnit. You don't have to install it manually since it is installed by composer.
 
 All Tests should go into tests/
-If you add any new functionality, please create the corresponding tests as well.
+If you add any new functionality or fix any bugs, please create the corresponding tests as well.
 
 To run all tests (assuming current working directory is the root of the project and everythin is set up):
 $ vendor/bin/phpunit
