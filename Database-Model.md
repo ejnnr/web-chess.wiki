@@ -1,7 +1,5 @@
 # Database Model
 
-# User Model
-
 This page describes all properties of a database in web-chess. It is not specifically about the Eloquent model used in the backend but rather uses the JSON representation as a guideline.
 
 ## Summary representation
