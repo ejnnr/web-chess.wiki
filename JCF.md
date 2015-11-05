@@ -11,13 +11,11 @@ This is the draft for the format that will be used for tranferring games between
 ## Example game
 
     {
-        "gameInfo": {
-            "eventInfo": {
-                "event": "Some tournament",
-                "site": "Alpha Centauri",
-                "date": "2328-06-23"
-            },
-            "whiteInfo": {
+        "meta": {
+            "event": "Some tournament",
+            "site": "Alpha Centauri",
+            "date": "2328-06-23",
+            "white": {
                 "name": "John Doe",
                 "ratings": [
                     {
@@ -26,7 +24,7 @@ This is the draft for the format that will be used for tranferring games between
                     }
                 ]
             },
-            "blackInfo": {
+            "black": {
                 "name": "Alien X-3552",
                 "ratings": [
                     {
@@ -80,7 +78,7 @@ This is the draft for the format that will be used for tranferring games between
 ## General
 * Whitespaces (except for those in strings of course) aren't important. If you intend the file to be read by humans, you should probably use line breaks and indentation, but otherwise you don't need them.
 * Remember that JSON requires double quotes for strings!
-* If any optional property of an object doesn't have a value, it is ommitted (instead of beeing set to null).
+* If any optional property of an object doesn't have a value, it is omitted (instead of beeing set to null).
 
 ### Representation of dates, colors, ...
 * Use ISO 8601 for dates and times
@@ -89,16 +87,15 @@ This is the draft for the format that will be used for tranferring games between
 
 ## Possible headers
 
-* eventInfo
- * event
- * site
- * eventDate (ISO 8601)
- * date (ISO 8601)
- * type: OTB, online, ... (TODO: specify exact names of differnt types)
- * boardNumber
- * timeControl (TODO: specify format)
- * startingPosition: as a FEN (TODO: support other formats?)
-* whiteInfo
+* event
+* site
+* eventDate (ISO 8601)
+* date (ISO 8601)
+* type: OTB, online, ... (TODO: specify exact names of differnt types)
+* boardNumber
+* timeControl (TODO: specify format)
+* startingPosition: as a FEN (TODO: support other formats?)
+* white
  * name
  * ratings: array:
     [
@@ -115,24 +112,22 @@ This is the draft for the format that will be used for tranferring games between
  * team
  * title: 'WM', 'GM', 'IM', 'FM', 'NM'
  * type: (engine, human) TODO: specify exact values
-* blackInfo (see whiteInfo)
+* black (see white)
  * name
  * rating
  * team
  * title
  * type
-* annotatorInfo (see whiteInfo)
+* annotator (see white)
  * name
  * rating
  * contact
   * email
  * country
-* openingInfo
- * name
- * ECO
-* outcome
- * termination TODO: specify possible values
- * result: 1 (white win), 0.5 (draw), 0 (black win) or -1 (no result)
+* opening
+* ECO
+* termination TODO: specify possible values
+* result: 1 (white win), 0.5 (draw), 0 (black win) or -1 (no result)
 
 ## Commands
 
