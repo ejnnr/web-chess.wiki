@@ -47,6 +47,7 @@ This is the list of all Exception Codes currently used:
  * 111: Invalid FEN syntax: no castling flags
  * 112: Invalid FEN syntax: one or more ranks don't contain 8 squares
  * 120: Trying to play illegal move
+ * 121: Trying to get promotion of illegal move
  * 130: Invalid SAN move syntax
  * 131: Ambiguous SAN move
  * 132: Illegal SAN move
