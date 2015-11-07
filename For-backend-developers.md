@@ -51,3 +51,4 @@ This is the list of all Exception Codes currently used:
  * 130: Invalid SAN move syntax
  * 131: Ambiguous SAN move
  * 132: Illegal SAN move
+ * 151: Bad JSON (for JCF)
