@@ -21,6 +21,7 @@
 **Models and Formats**
 * [[IDs]]
 * [[JSON chess format|JCF]]
+* [[Binary chess format|BCF]]
 * [[User Model]]
 * [[Database Model]]
 * [[Game]]
