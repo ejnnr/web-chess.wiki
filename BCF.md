@@ -1,5 +1,7 @@
 # Binary Chess Format
 
+_Note: BCF is specifically designed to store JCF games with annotations like commands. Since JCF is compatible to PGN, BCF can also store pgn games but this isn't necessarily the most space-efficient method._
+
 [[JCF]] is great for storing and transmitting a small number of games becuase it is easy to parse and even readable by humans.
 But for large amounts of games it simply takes way too much disk space.
 Therefore another format is used for storing games in the MySQL database:
