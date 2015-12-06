@@ -15,3 +15,12 @@ Therefore another format is used for storing games in the MySQL database:
 * Annotations look like this:
 `1 type (7-bit)  value (8-bit)`
  * type can be NAG, variation start, variation end, comment start, comment end, command start or command end
+
+List of annotation types:
+* NAG: 1 => 001
+* variation start: 2 => 010
+* variation end: 3 => 011
+* comment start: 4 => 100
+* comment end: 5 => 101
+* command start: 6 => 110
+* command end: 7 => 111
