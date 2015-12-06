@@ -26,5 +26,20 @@ List of annotation types:
  * starts a utf-8 encoded string
 * comment end: 5 => 101
 * command start: 6 => 110
+ * This is only used for custom commands that are not supported with a own annotation type (see below)
  * TODO: define format
 * command end: 7 => 111
+
+The following commands have their own annotation type:
+* timeAfter
+ * the following two bytes are the time in seconds
+* timeSpent
+ * the following two bytes are the time in seconds
+* highlight
+ * square(1 byte, only last three bits are used) color(3 byte, RGB) [commentStart comment commentEnd]
+* arrow
+ * arrow(1 byte, last three bits dest, three bits before departure) color(3 byte, RGB)
+* diagram
+ * no following bytes
+* evaluation
+ * value in centipawns(2 bytes) [commentStart engine name commentEnd]
