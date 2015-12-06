@@ -1,6 +1,6 @@
 # Versioning
 
-web-chess uses some sort of [semantic versioning](http://semever.org). Since it isn't a library however, the focus isn't on backwards compatibility but rather on how much changes.
+web-chess uses some sort of [semantic versioning](http://semever.org). Since it isn't a library however, the focus isn't on backwards compatibility but rather on the amount of time needed to upgrade.
 
 _major.minor.fix_
 
