@@ -24,7 +24,7 @@ List of annotation types:
 * variation end: 3 => 011
 * comment start: 4 => 100
  * starts a utf-8 encoded string
-* comment end: 5 => 101
+ * stops when it finds 0b00000000
 * command start: 6 => 110
  * This is only used for custom commands that are not supported with a own annotation type (see below)
  * TODO: define format
