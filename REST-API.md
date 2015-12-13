@@ -30,10 +30,11 @@ All resources that are accessible via GET can also be used with HEAD to return h
 | /databases/{id}              | DELETE   | Deletes the database with all its games                     |
 | /databases/{id}/games        | GET      | Returns a list of games in database {id}                    |
 | /databases/{id}/games        | POST     | Adds a new game to database {id}                            |
-| /databases/{id}/games/{id}   | GET      | Returns the complete game {id}                              |
-| /databases/{id}/games/{id}   | PUT      | Overwrites the game                                         |
-| /databases/{id}/games/{id}   | PATCH    | Changes specific properties of the games                    |
-| /databases/{id}/games/{id}   | DELETE   | Deletes the game                                            |
+| /games                       | GET      | Returns a list of games available to the current user       |
+| /games/{id}                  | GET      | Returns the complete game {id}                              |
+| /games/{id}                  | PUT      | Overwrites the game                                         |
+| /games/{id}                  | PATCH    | Changes specific properties of the games                    |
+| /games/{id}                  | DELETE   | Deletes the game                                            |
 | /users                       | GET      | Returns a list of al users                                  |
 | /users                       | POST     | Creates a new user                                          |
 | /users/{id}                  | GET      | Returns a representation of the user {id}. If not authenticated as that user, only public information is shown.               |
