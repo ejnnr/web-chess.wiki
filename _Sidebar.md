@@ -32,5 +32,4 @@
 
 **REST API**
 * [[Overview|REST API Overview]]
-* [[Authentication]]
 * [[Example Ouput]]
