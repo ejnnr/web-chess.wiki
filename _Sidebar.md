@@ -30,5 +30,7 @@
 * [[Contact]]
 * [[Titles]]
 
-**API**
-* [[The REST API|REST API]]
+**REST API**
+* [[Overview|REST API Overview]]
+* [[Authentication]]
+* [[Example Ouput]]
