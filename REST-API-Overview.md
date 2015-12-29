@@ -53,3 +53,19 @@ All resources that are accessible via GET can also be used with HEAD to return h
 | /user                        | GET      | Returns a representation of the currently authenticated user|
 | /user                        | PATCH    | Changes specific properties of currently authenticated user |
 | /user                        | DELETE   | Deletes the currently authenticated user TODO:implement     |
+
+## Parameters on GET requests
+
+The following parameters are available on all GET requests:
+- `select=<string>;<string>` The properties to retrieve
+
+The following parameters are available for all GET requests of resource collections:
+- `page=<int>`
+- `search=<string>`
+- `searchFields=<string>;<string>`
+- `orderBy=<string>` The field the resources will be ordered by
+- `direction=<asc|desc>`
+- `include=<string>;<string>` relationships to include
+
+The folloing parameter is only available for GET /games:
+- `tag=<int>;<int>` tag ids the game must have
