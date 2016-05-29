@@ -43,32 +43,34 @@ This is the draft for the format that will be used for tranferring games between
                 "comment": "What an excellent move! The knight is very well placed on a3 and seriously pressurizes the black kingside.",
                 "NAG": [
                     3
-                ],
-            }
+                ]
+            },
             {
                 "from": "e7",
                 "to": "e5",
                 "comment": "Black is helpless against his oppnonents attack. This move only makes things worse because it weakens the black king.",
                 "NAG": [
                     2
-                ],
+                ]
             },
             {
                  "from": "g1",
                  "to": "h3",
                  "comment": "Bringing the other knight into the attack. Black seemed to be so irritated by his oppnonents moves, that he lost on time.",
                  "variations": [
-                     {
-                        "from": "g8",
-                        "to": "h6",
-                        "comment": "This would have been the correct answer, protecting the vulnerable f7 square"
-                    },
-                    {
-                         "from": "a3",
-                         "to": "c4",
-                         "comment": "But after this move, black can basically resign"
-                     }   
-                  ]  
+                      [ 
+                          {
+                              "from": "g8",
+                              "to": "h6",
+                              "comment": "This would have been the correct answer, protecting the vulnerable f7 square"
+                          },
+                          {
+                               "from": "a3",
+                               "to": "c4",
+                               "comment": "But after this move, black can basically resign"
+                           }   
+                        ]
+                 ]  
             }
         ]
     }
