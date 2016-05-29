@@ -44,35 +44,31 @@ This is the draft for the format that will be used for tranferring games between
                 "NAG": [
                     3
                 ],
-                "children": [
-                    {
-                        "from": "e7",
-                        "to": "e5",
-                        "comment": "Black is helpless against his oppnonents attack. This move only makes things worse because it weakens the black king.",
-                        "NAG": [
-                            2
-                        ],
-                        "children": [
-                            {
-                                "from": "g1",
-                                "to": "h3",
-                                "comment": "Bringing the other knight into the attack. Black seemed to be so irritated by his oppnonents moves, that he lost on time."
-                            }
-                        ]
-                    },
-                    {
+            }
+            {
+                "from": "e7",
+                "to": "e5",
+                "comment": "Black is helpless against his oppnonents attack. This move only makes things worse because it weakens the black king.",
+                "NAG": [
+                    2
+                ],
+            },
+            {
+                 "from": "g1",
+                 "to": "h3",
+                 "comment": "Bringing the other knight into the attack. Black seemed to be so irritated by his oppnonents moves, that he lost on time.",
+                 "variations": [
+                     {
                         "from": "g8",
                         "to": "h6",
-                        "comment": "This would have been the correct answer, protecting the vulnerable f7 square",
-                        "children": [
-                            {
-                                "from": "a3",
-                                "to": "c4",
-                                "comment": "But after this move, black can basically resign"
-                            }
-                        ]
-                    }        
-                ]
+                        "comment": "This would have been the correct answer, protecting the vulnerable f7 square"
+                    },
+                    {
+                         "from": "a3",
+                         "to": "c4",
+                         "comment": "But after this move, black can basically resign"
+                     }   
+                  ]  
             }
         ]
     }
