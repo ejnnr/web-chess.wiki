@@ -1,0 +1,3 @@
+* Branching model
+
+The branching workflow used for web-chess is [[http://datasift.github.io/gitflow][hubflow]], a fork of [[http://nvie.com/posts/a-successful-git-branching-model/][gitflow]] including integration with Github. We strongly recommend you to use the [[https://github.com/datasift/gitflow][hubflow tools]] to ease development.

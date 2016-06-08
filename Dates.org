@@ -1,0 +1,3 @@
+* Dates and times
+
+Dates and times are represented using [[https://en.wikipedia.org/wiki/ISO_8601][ISO 8601]].

@@ -1,0 +1,35 @@
+**** For Users
+- [[FAQ|User-FAQ]]
+
+**** For Admins
+- [[Setup]]
+
+**** For Developers
+
+*Contributing*
+- [[Developer setup]]
+- [[Coding Guidelines]]
+- [[Branching model]]
+- [[Versioning]]
+- [[For frontend developers]]
+- [[For backend developers]]
+
+*How it works*
+- [[Overview]]
+- [[Authorization]]
+
+*Models and Formats*
+- [[IDs]]
+- [[JCF][JSON chess format]]
+- [[BCF][Binary chess format]]
+- [[User Model]]
+- [[Database Model]]
+- [[Game]]
+- [[Dates]]
+- [[Ratings]]
+- [[Contact]]
+- [[Titles]]
+
+*REST API*
+- [[REST API Overview][Overview]]
+- [[Example Ouput]]

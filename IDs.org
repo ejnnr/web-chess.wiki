@@ -1,0 +1,2 @@
+IDs are generated using [[http://hashids.org/php/][Hashids]]. The salt is the Laravel app-key from .env.
+The encoded number is the id from the mysql database.

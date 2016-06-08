@@ -1,2 +1,0 @@
-# Setup
-There is no release version of this project yet. If you'd like to setup the developer version, please refer to [[Setup for developers|Developer-setup]]. Note however that web-chess is lacking most of its planned features and isn't really usable yet.

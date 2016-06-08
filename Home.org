@@ -1,0 +1,7 @@
+* Web-chess wiki
+
+What do you want?
+- [[Use-web-chess][use web-chess]]
+- [[FAQ][learn more about web-chess]]
+- [[contributing][contribute]]
+- [[Overview][learn how web-chess works]]
