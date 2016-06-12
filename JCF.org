@@ -52,12 +52,7 @@ This is the draft for the format that will be used for tranferring games between
             "comment": "Black is helpless against his oppnonents attack. This move only makes things worse because it weakens the black king.",
             "NAG": [
                 2
-            ]
-        },
-        {
-            "from": "g1",
-            "to": "h3",
-            "comment": "Bringing the other knight into the attack. Black seemed to be so irritated by his oppnonents moves, that he lost on time.",
+            ],
             "variations": [
                 [ 
                     {
@@ -71,7 +66,12 @@ This is the draft for the format that will be used for tranferring games between
                           "comment": "But after this move, black can basically resign"
                     }   
                 ]
-            ]  
+            ]
+        },
+        {
+            "from": "g1",
+            "to": "h3",
+            "comment": "Bringing the other knight into the attack. Black seemed to be so irritated by his oppnonents moves, that he lost on time."  
         }
     ]
 }
