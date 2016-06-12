@@ -93,10 +93,10 @@ This is the draft for the format that will be used for tranferring games between
 - site
 - eventDate (ISO 8601)
 - date (ISO 8601)
-- type: OTB, online, ... (TODO: specify exact names of differnt types)
+- type: OTB, online, ... (TODO: specify exact names of different types)
 - boardNumber
 - timeControl (TODO: specify format)
-- startingPosition: as a FEN (TODO: support other formats?)
+- startingPosition: in FEN (TODO: support other formats?)
 - white
   - name
   - ratings: array:
@@ -162,7 +162,7 @@ However most commands don't take that many arguments or even none at all.
 |------------+--------------------------------------------------------+----------------------------------------------------------------------------------------------------------------|
 | timeAfter  | string: time                                           | the time the player had on his clock after making the move                                                     |
 | timeSpent  | string: time                                           | the time spent on the move                                                                                     |
-| highlight  | string: square, string: color, (optional) string: text | highights a square in a color and shows _text_ when hovering over that square -in the position after the move) |
+| highlight  | string: square, string: color, (optional) string: text | highights a square in a color and shows _text_ when hovering over that square (in the position after the move) |
 | arrow      | string: from, string: to, string: color                | shows an arrow from a square to another one                                                                    |
 | diagram    |                                                        | show a diagram after this move when exporting the game                                                         |
 | evaluation | {string: engine, number: value}                        | the evaluation given to the position after the move                                                            |
